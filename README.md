@@ -22,7 +22,7 @@ To develop a General Knowledge quiz application that tests users' knowledge thro
  Compare the selected answers with the correct answers, calculate the score, and display the results.
 
 ### PROGRAM:
-```
+```PY
 import os
 import io
 import IPython.display
